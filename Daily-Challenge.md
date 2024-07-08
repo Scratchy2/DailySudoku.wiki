@@ -1,4 +1,4 @@
-# Daily Challenge
+# Overview
 **Each day bears a completely different puzzle from the previous day! The solution of the puzzle, the numbers removed from the puzzle, and difficulty will always stay the same when launched in the same day, no matter how many times you start the daily challenge! But there's something else associated with the daily challenge:**
 
 ## Skill Points
