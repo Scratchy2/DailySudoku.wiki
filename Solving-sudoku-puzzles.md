@@ -1,4 +1,4 @@
-# Solving sudoku puzzles
+# Overview
 **Sudoku puzzles are interesting, because they can all be solved logically without guessing. However, you need patience, because Sudoku rewards patient people. So just when you think a puzzle is impossible to solve without guessing, think again. You might just need to take a break for a bit and come back to it later. This can also help if you're frustrated with the puzzle. That being said, here are some rules to Sudoku:**
 
 ## Rows
