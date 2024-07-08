@@ -1,4 +1,4 @@
-# Custom Difficulty
+# Overview
 **When you first start Daily Sudoku, there will be two buttons, of which one of those is called "Custom Difficulty." After clicking this button, there will be 6 different difficulties for you to choose from, **Very Easy**, **Easy**, **Medium**, **Hard**, **Expert**, and **Master**. Here is a short description of each difficulty (for reference, there are <ins>81 total numbers</ins> in a Sudoku puzzle):**
 
 ## Very Easy
