@@ -48,8 +48,8 @@ These are strategies that beginners might not know how to use at first because o
 If you see 4 notes of the same number that are in 2 rows 2 columns, and 4 3x3 blocks, you might have an X-wing. You definitely have an X-wing if there are 2 columns that all have the same note. Since there will be a number in each column, **you can erase the other notes of that number in the 2 columns**. Take a look at this image (image from Sudoku.com).  
 ![xw](https://sudoku.com/img/post-images/1691408472-X-wing_2.png)  
 In this case, the pink numbers can be erased, and the 4s that are blue and purple are the 2 possibilities.
-### Y-wing
-The Y-wing is a little different, because it only uses 3 points instead of 4. If you find a cell with 2 notes (the pivot), look for 2 other cells with 2 notes (the pincers). These pincers will need to be in the same row, column, or 3x3 block as the pivot. If they are, then **you can erase any numbers that the pincers have in common where they intersect**.
+### Y-Wing
+The Y-Wing is a little different, because it only uses 3 points instead of 4. If you find a cell with 2 notes (the pivot), look for 2 other cells with 2 notes (the pincers). These pincers will need to be in the same row, column, or 3x3 block as the pivot. If they are, then **you can erase any numbers that the pincers have in common where they intersect**.
 ### Swordfish
 This is also slightly similar to the X-wing, but instead of using 2 sets of cells, you use 3. If there are 3 columns that have a number in common that also have 2 options for a specific number (called the "fish number") to go in, then there are only 2 possibilities for the entire arrangement that don't cause 2 6s to be in a column. **You can erase any other notes in the 3 columns with the "fish number"** because that would cause 2 6s to be in a column.
 
