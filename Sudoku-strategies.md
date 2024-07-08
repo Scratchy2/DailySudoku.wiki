@@ -1,4 +1,4 @@
-# Sudoku strategies
+# Overview
 **In DailySudoku v2, there are no notes (that's what printing is for), but there are several strategies that will help you with solving Sudoku puzzles. Most of them will be listed here.**
 
 ## General strategies
