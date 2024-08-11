@@ -1,5 +1,5 @@
 # Overview
-**In DailySudoku v2, there are no notes (that's what printing is for), but there are several strategies that will help you with solving Sudoku puzzles. Most of them will be listed here.**
+**In DailySudoku v2, there are no notes. However, in DailySudoku v3, there are notes. If you would like to print the puzzle because you are more comfortable with paper, you may continue to do that. But there are several strategies that will help you with solving Sudoku puzzles. Most of them will be listed here.**
 
 ## General strategies
 These strategies will work for just about any puzzle:
