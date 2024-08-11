@@ -1,1 +1,1 @@
-Look through each page for specific information on each part of the program.
+Once you have read enough of this wiki, try out DailySudoku v3!
