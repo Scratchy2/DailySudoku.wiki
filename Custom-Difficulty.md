@@ -12,4 +12,6 @@ Every puzzle generated with this difficulty will have a star difficulty of **3.0
 ## Expert
 Every puzzle generated with this difficulty will have a star difficulty of **4.0★-4.9★**. This difficulty typically leaves you with **27-29 numbers.**
 ## Master
-Every puzzle generated with this difficulty will have a star difficulty of **5.0★-6.0★**. This difficulty typically leaves you with **23-25 numbers.**
+Every puzzle generated with this difficulty will have a star difficulty of **5.0★-5.9★**. This difficulty typically leaves you with **23-25 numbers.**
+## Grandmaster
+This difficulty is very rare, as you must get exactly **6.0★** to achieve this difficulty. This difficulty typically leaves you with **22-25 numbers.**
