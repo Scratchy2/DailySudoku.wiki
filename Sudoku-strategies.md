@@ -45,7 +45,7 @@ If you see 2 or 3 of a number in a row or column, you know **that number cannot 
 ## Advanced strategies
 These are strategies that beginners might not know how to use at first because of how they work:
 ### X-Wing
-If you see 4 notes of the same number that are in 2 rows 2 columns, and 4 3x3 blocks, you might have an X-wing. You definitely have an X-wing if there are 2 columns that all have the same note. Since there will be a number in each column, **you can erase the other notes of that number in the 2 columns**. Take a look at this image (image from Sudoku.com).  
+If you see 4 notes of the same number that are in 2 rows, 2 columns, and 4 3x3 blocks, you might have an X-wing. You definitely have an X-wing if there are 2 columns that all have the same note. Since there will be a number in each column, **you can erase the other notes of that number in the 2 columns**. Take a look at this image (image from Sudoku.com).  
 ![xw](https://sudoku.com/img/post-images/1691408472-X-wing_2.png)  
 In this case, the pink numbers can be erased, and the 4s that are blue and purple are the 2 possibilities.
 ### Y-Wing
