@@ -1,1 +1,1 @@
-Once you have read enough of this wiki, try out DailySudoku v3.1!
+Once you have read enough of this wiki, try out DailySudoku v3.3!
